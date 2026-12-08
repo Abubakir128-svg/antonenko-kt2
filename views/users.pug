@@ -1,0 +1,12 @@
+extends layout
+
+block content
+  p: a(href='/users/create') Создать пользователя
+  if users.length
+    ul.users
+      each user in users
+        li
+          h2= user.name
+          p= user.email
+  else
+    p Пользователей пока нет.
